@@ -216,16 +216,7 @@ The Bank of Botswana explicitly licenses and oversight-recognizes key payment op
 
 ---
 
-📊 I can turn these regulatory guideline
-
 ## 4. Compliance 
-
-- **Data protection law:**
-- **Regulator:**
-- **Consent requirements:**
-- **Data retention rules:**
-- **Sources:**
-
 ## 5. Open questions
 
 -
