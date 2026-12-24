@@ -153,6 +153,70 @@ The Bank of Botswana explicitly licenses and oversight-recognizes key payment op
 ---
 
 ## 4. Compliance 
+# Botswana Identity Verification (KYC) & Data Protection Compliance Framework
+
+Identity verification and Customer Due Diligence (CDD) in Botswana are governed by the intersection of data privacy legislation and anti-money laundering / countering the financing of terrorism (AML/CFT) statutes [1-3].
+
+---
+
+### 1. Data Protection Act 2024 (DPA 2024)
+* **Legislative Status & Scope**: The **Data Protection Act 2024** repealed and re-enacted the Data Protection Act 2018, entering into force on **January 14, 2025** [4, 5]. It aligns Botswana's data privacy framework closely with the EU's GDPR while establishing criminal penalties ranging from 3 to 12 years for specific violations [5, 6].
+* **Application**: The DPA 2024 applies to both automated and non-automated processing of personal data [4, 7]. It binds controllers established in Botswana as well as foreign entities targeting data subjects or operating within Botswana [7-9].
+* **Core Processing Principles**: The statute codifies strict conditions for lawful processing, including data minimization, accuracy, storage limitation, purpose limitation, and accountability [4, 10, 11].
+* **Mandatory DPO & DPIA Obligations**:
+  * **Data Protection Officer (DPO)**: Mandatory under Section 69 where processing is conducted by a public authority, where core activities require regular and systematic monitoring of data subjects on a large scale, or where core activities involve large-scale processing of sensitive personal data or criminal offense records [12-14]. Regulated entities must formally notify the Commission of their DPO appointment [12].
+  * **Data Protection Impact Assessment (DPIA)**: Mandatory under Section 65 when deploying new technologies likely to pose high risks to data subjects, including automated profiling, large-scale biometric processing, or systematic public area monitoring [14, 15].
+
+---
+
+### 2. Key Regulatory Authorities
+* **Information and Data Protection Commission**: The primary independent public enforcement body established to oversee, investigate, and enforce compliance under the DPA 2024 [1, 4, 11, 16].
+* **AML/CFT Supervisory Authorities**:
+  * **Bank of Botswana (BoB)**: Supervisory authority for commercial banks and payment institutions [17].
+  * **Non-Bank Financial Institutions Regulatory Authority (NBFIRA)**: Supervisory authority overseeing non-bank financial entities under Section 53 of the NBFIRA Act 2023 and Section 49 of the FI Act 2022 [18].
+  * **Financial Intelligence Agency (FIA)**: The central national agency responsible for receiving financial intelligence, receiving Suspicious Transaction Reports (STRs), and directing overall AML/CFT supervision [2, 19, 20].
+
+---
+
+### 3. Consent, Legal Basis & Biometric Verification
+
+| Data Category | Legal Classification & Statutory Basis | Operational Compliance Requirements |
+| :--- | :--- | :--- |
+| **Biometric Data** | **Sensitive Personal Data** (DPA 2024, Section 30) [16, 21] | Requires **explicit consent** from the data subject; implied or presumed consent is legally invalid [21]. Large-scale biometric processing mandates a DPIA and a DPO appointment [12-15]. |
+| **Standard Identity Documents** | **Legal Obligation** (DPA 2024, Section 26; FI Act 2022, Section 16 & 20) [1, 2, 22] | Grounded in statutory compliance duties under the FI Act 2022 [2, 3, 22]. Accepted identification documents include the national identity card (**Omang**) for citizens, valid **passports** for non-citizens, and **refugee identity cards** for recognized refugees [19, 23]. |
+
+---
+
+### 4. Cross-Border Data Transfers & Localisation Requirements
+International personal data transfers are governed by Section 74 of the DPA 2024 and the **Transfer of Personal Data Order (SI No. 95 of July 2022)** [1, 24].
+
+* **Data Localisation Mandate**: When transferring personal data outside Botswana, data controllers and processors **must store a complete, secure, and accessible copy of the personal data within Botswana** [1].
+* **Three-Tier Transfer Framework**:
+  1. **Adequacy Decisions**: Transfers permitted without further authorization to countries recognized by the Commission as affording an adequate level of data protection [1, 24].
+  2. **Appropriate Safeguards**: In the absence of an adequacy decision, transfers require safeguards such as **Standard Contractual Clauses (SCCs)** adopted by the Commission or approved **Binding Corporate Rules (BCRs)** under Section 77 [1, 10, 24-26].
+  3. **Statutory Derogations**: Under Section 78, transfers may occur under specific exceptions, such as explicit consent after being informed of specific transfer risks, contract performance, public interest, or defense of legal claims [1, 27].
+
+---
+
+### 5. Retention Periods & Legislative Precedence (DPA vs. FI Act)
+* **Mandatory 20-Year AML Retention**: Section 32 of the Financial Intelligence Act 2022 mandates that regulated entities retain identity verification files, customer due diligence documentation, account records, and transaction data for **at least 20 years** [2, 28-30].
+  * For business relationships, the 20-year period runs from the **termination of the business relationship** [2, 28, 30].
+  * For occasional transactions, the 20-year period runs from the **date of the transaction** [28, 30].
+* **Statutory Precedence of the FI Act**: Under Section 3 of the Financial Intelligence Act, in the event of any conflict or inconsistency between the FI Act and the DPA 2024 (or any other law regarding financial offenses), **the Financial Intelligence Act takes precedence** [3].
+* **Exemptions & Tipping-Off Restrictions**:
+  * The DPA’s "right to erasure" (right to be forgotten) **does not apply** to CDD and transaction records during the mandatory 20-year AML retention period [30].
+  * The DPA right to information is restricted under Section 46 of the FI Act: entities are legally forbidden from informing a customer if a Suspicious Transaction Report (STR) has been submitted to the FIA ("tipping-off" offense) [19, 20].
+* **Post-Retention Disposal**: Following the expiration of the 20-year statutory period, entities must enforce policies for the secure and irreversible deletion or destruction of personal data in accordance with DPA storage limitation principles [30].
+
+---
+
+### 6. Official Legal & Regulatory References
+1. **Data Protection Act 2024** (Act No. 14 of 2024; commenced Jan 14, 2025) [4, 5, 31].
+2. **Financial Intelligence Act No. 2 of 2022** (FI Act 2022) [3, 22, 28].
+3. **Transfer of Personal Data Order** (Statutory Instrument No. 95 of July 2022) [1].
+4. **NBFIRA Guidance Note**: *Reconciling Data Protection and Anti-Money Laundering/Countering the Financing of Terrorism (AML/CFT) Obligations for NBFIs* [2, 3, 18].
+5. **Data Protection Regulations** (General, Registration, Complaints Handling, and Civil Registration) [32].
+
 ## 5. Open questions
 
 -
