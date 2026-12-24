@@ -26,12 +26,6 @@ Botswana operates a **single foundational identity architecture** managed by the
 
 ---
 
-## System Integration & Inter-Agency Workflows
-
-1. **Breeder Linkage:** Birth registration establishes the initial **UID**, which automatically populates the National Identification System (NIS) when a citizen turns 16 [3, 4].
-2. **Real-Time Death Lifecycle:** When a death is registered with the DCNR, the status in the central database changes from **'Live' to 'Deceased'**, automatically updating interfaced government databases (e.g., payroll, transport, electoral rolls) [3, 4].
-3. **Social Protection Services:** Programs under the Department of Social Protection (such as Old Age Pensions and Destitute Persons Programs) utilize **smart cards** (issued via Botswana Post / Smartswitch) that verify identity using biometrics stored against the recipient's Omang profile [30, 31].
-
 ## 2. Verification providers
 # Botswana KYC & Identity Verification Software Guide
 
