@@ -13,8 +13,10 @@ For identity verification covering the **Botswana National Identity Card (Omang)
 ### **Detailed Provider Breakdown**
 
 #### **1. Didit**
+
 * **Omang Verification Type:** **Document-only** (0 government database checks connected for Botswana as of late 2026) [1, 2, 11]. Requires capturing both the front and back of the Omang identity card [5, 12].
-* **Supported Checks:** 
+* **Supported Checks:**
+  
   * ID document verification (reads Omang front/back, Passport, and Driver's Licence) [5, 13].
   * NFC chip reading (supported for Botswana Passports) [2, 5].
   * Passive liveness detection and 1:1 face match [1, 14].
@@ -194,6 +196,7 @@ The Bank of Botswana explicitly licenses and oversight-recognizes key payment op
 ---
 
 ### Official Sources & Documents
+
 1. *Bank of Botswana — Electronic Payment Services (Amendment) Regulations, 2026 (Statutory Instrument No. 46 of 2026)* [3, 4, 30]
 2. *Bank of Botswana — Regulatory Sandbox Guidelines* [5-7, 31, 32]
 3. *Bank of Botswana — Enhancement to the Clearing and Settlement Framework for Electronic Funds Transfers Press Release (31 Dec 2025)* [16-18, 33]
@@ -213,6 +216,7 @@ The Bank of Botswana explicitly licenses and oversight-recognizes key payment op
 ## 1. Provider Analysis: Identity Verification & Payout Infrastructure
 
 ### Didit (Digital Identity & AML Screening)
+
 **Didit** provides identity verification and anti-money laundering (AML) compliance services for individuals and businesses operating in Botswana [1-3].
 
 * **Sandbox vs. Production Access**: 
@@ -233,6 +237,7 @@ The Bank of Botswana explicitly licenses and oversight-recognizes key payment op
 ---
 
 ### Orange Money Botswana via Tingg (Mobile Money Payouts & Checkout)
+
 **Orange Money Botswana** offers mobile wallet payment acceptance and payout flows integrated via Cellulant’s **Tingg** payment platform [12, 13].
 
 * **Sandbox vs. Production Access**:
@@ -248,6 +253,7 @@ The Bank of Botswana explicitly licenses and oversight-recognizes key payment op
 ---
 
 ### MyZaka Mascom Money (Mobile Wallet & Card Payouts)
+
 **MyZaka** (operated by Mascom) provides mobile e-money and card-based payout and disbursement services in Botswana [16, 17].
 
 * **Sandbox vs. Production Access**:
@@ -284,6 +290,7 @@ The **Bank of Botswana (BoB) Regulatory Sandbox** establishes a structured live-
 ```
 
 ### Sandbox Access Requirements & Mechanics
+
 * **Eligibility**: Open to unlicensed fintech start-ups (operating independently or in partnership with licensed local financial institutions) and existing financial institutions licensed under the *Banking Act*, *Electronic Payment Services (EPS) Regulations*, or *National Clearance and Settlement Systems (NCSS) Act* [18, 19].
 * **Application Procedure**: Submissions are filed electronically through the Bank of Botswana Regulatory Sandbox Platform or submitted directly via email to `Sandbox@bob.bw` [20].
 * **Required Application Documentation**:
@@ -296,6 +303,7 @@ The **Bank of Botswana (BoB) Regulatory Sandbox** establishes a structured live-
   * **Governance Approval**: Changes in key personnel, directors, or controller shareholding require prior Bank of Botswana approval [22].
 
 ### Production Access & Graduation Pathways
+
 * **Exit Evaluation**: Sandbox participants must submit a final testing report **30 calendar days before the testing period expires** [22].
 * **Graduation Pathways to Production**:
   1. **Full Licensing**: Issuance of a formal license or authorization under the relevant statutory framework (e.g., EPS License) [24].
@@ -322,6 +330,7 @@ To offer electronic payment services or payout solutions in production outside t
 ```
 
 ### 1. Corporate Incorporation & Capital Requirements
+
 * **Legal Entity**: Must be incorporated in Botswana as a corporate body under the *Companies Act* [26].
 * **Initial Capital Tiers**:
   * **Electronic Money Issuance** (e-wallets, stored value): Minimum initial capital of **BWP 2,000,000** [16].
@@ -330,15 +339,18 @@ To offer electronic payment services or payout solutions in production outside t
 * **Capital Verification**: Supported by ordinary shares, retained earnings, or verifiable reserves, backed by 5-year financial projections and bank-verified liquidity statements [16, 26].
 
 ### 2. Fit and Proper Vetting & Governance
+
 * **Security Vetting**: Directors, Ultimate Beneficial Owners (UBOs), Principal Officers, and Senior Managers must complete **Form C** and the *Botswana Government Security Vetting Consent and Authorisation Form* to permit background financial propriety checks [26].
 * **Application Contact**: Complete application packages (Form A and attachments) are submitted to `epslicensing@bob.bw` [16, 26].
 * **Governance Segregation**: Payment service operations must be maintained as a separate business unit with separate books of account and segregated management structures [26].
 
 ### 3. Safeguarding of Customer Funds
+
 * **100% Float Safeguarding**: EPS providers must maintain **100% of the electronic money float** as cash balances in a dedicated cash account at a licensed commercial bank in Botswana [26].
 * **Documentation**: Requires a formal account confirmation letter and a signed settlement agreement with the partner commercial bank [26].
 
 ### 4. Anti-Money Laundering (AML) & Customer Due Diligence (CDD)
+
 * **Standard CDD**: Requires establishing customer identity, verifying beneficial owners, understanding account rationale, and executing ongoing transaction monitoring [27].
 * **Simplified Due Diligence (SDD)**: Under Section 28 of the *Financial Intelligence Act 2022*, low-risk or low-income accounts qualify for reduced due diligence [28, 29]:
   * **Identity Verification**: Verified via Omang (citizens), Passport (foreigners), or Refugee ID [16, 29].
@@ -347,6 +359,7 @@ To offer electronic payment services or payout solutions in production outside t
 * **20-Year Record Retention Rule**: Transaction records, CDD archives, account files, and business correspondence **must be retained for 20 years** from the date a transaction or relationship is concluded under Sections 31–32 of the *Financial Intelligence Act 2022* [31].
 
 ### 5. Data Protection & Operational Resilience
+
 * **Data Protection Act 2024**: Financial institutions processing personal data must establish a legal basis under the *Financial Intelligence Act*, appoint a Data Protection Officer (DPO) where applicable, and complete Data Protection Impact Assessments (DPIAs) for high-risk processing [32].
 * **72-Hour Breach Notification**: Qualifiable personal data breaches must be reported to the Information and Data Protection Commission within **72 hours** [32].
 
