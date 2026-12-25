@@ -5,6 +5,7 @@ The detailed KYC and payment provider baseline is pending. Follow [#74](https://
 ## Botswana KYC / ID verification providers
 
 ### **Executive Overview & Government Database Status in Botswana**
+
 For identity verification covering the **Botswana National Identity Card (Omang)**, direct government ID database checks are **currently unavailable** across providers with explicit Botswana integration data (such as Didit and AttestID) [1-3]. Consequently, verification in Botswana relies primarily on **document-only workflows** (capturing front and back photos, OCR field extraction, liveness testing, and 1:1 facial matching) [4-7]. Smile ID and VerifyAfrica provide pan-African coverage, with Smile ID connecting to government ID databases across 30+ African countries generally [8-10].
 
 ---
@@ -26,6 +27,7 @@ For identity verification covering the **Botswana National Identity Card (Omang)
 * **Official Documentation Links:** [Didit Developer Docs](https://docs.didit.me/) [21], [Didit API Reference](https://docs.didit.me/api-reference) [21], and [Didit Botswana Overview](https://didit.me/solutions/countries/botswana/) [11].
 
 #### **2. AttestID (by Brimsage)**
+
 * **Omang Verification Type:** **Document-only** [6, 7]. Photographs both front and back of the Omang, extracts printed fields, cross-validates the back against the front for tampering, and matches the ID photo against a live selfie [6, 7, 22].
 * **Supported Checks:** Front & back Omang OCR, passport MRZ validation (ICAO 9303 standard), back-to-front match validation, selfie passive liveness detection, 1:1 biometric face matching, and cross-company fraud screening [6, 22, 23].
 * **Sandbox:** Immediate sandbox API keys issued upon registration, including **20 free verifications** with no credit card required [6, 24, 25].
@@ -34,6 +36,7 @@ For identity verification covering the **Botswana National Identity Card (Omang)
 * **Official Documentation Links:** [AttestID Developer Docs](https://brimsage.co.ls/developer_documentation) [29], [AttestID Setup Guide](https://brimsage.co.ls/developer_documentation/setup-guide) [30], and [AttestID Botswana Page](https://brimsage.co.ls/kyc/botswana) [27].
 
 #### **3. Smile ID (Smile Identity)**
+
 * **Omang Verification Type:** Supports onboarding for 5 ID types in Botswana (National ID/Omang, Driver's License, Passport, Resident ID, and Travel Documents) [31-33]. Includes government ID database access across 30+ African countries generally [8].
 * **Supported Checks:** SmartSelfie™ biometric liveness detection and 1:1 face matching (99.8% accuracy on African faces), OCR document extraction (96% accuracy), duplicate account prevention (Smile Secure), and global AML screening (1,100+ lists) [8, 31, 34-36].
 * **Sandbox:** Developer portal and free sandbox tier available [8, 9].
@@ -42,6 +45,7 @@ For identity verification covering the **Botswana National Identity Card (Omang)
 * **Official Documentation Links:** [Smile ID Developer Docs](https://docs.usesmileid.com/) [9, 38], [Smile ID Botswana Compliance](https://smile.id/countries/botswana) [9, 34], and [VektorIndex Smile ID Audit](https://www.vektorindex.com/compare/smile-identity-kyc-africa-verification) [37].
 
 #### **4. Dojah**
+
 * **Omang Verification Type:** Pan-African identity and document verification API (covers 3,000+ document types across 150+ countries) [39, 40].
 * **Supported Checks:** Document OCR, liveness testing, biometric facial matching, AML watchlist screening, address verification, device/IP analysis, and no-code onboarding widgets [40, 41].
 * **Sandbox:** **Free tier / trial available** [39, 42].
@@ -50,6 +54,7 @@ For identity verification covering the **Botswana National Identity Card (Omang)
 * **Official Documentation Links:** [Dojah Developer Docs](https://docs.dojah.io/) [43] and [VektorIndex Dojah Audit](https://www.vektorindex.com/compare/dojah-identity-verification-africa) [39].
 
 #### **5. Youverify**
+
 * **Omang Verification Type:** West Africa / Nigeria-focused identity verification and AML platform [37].
 * **Supported Checks:** KYC document checks, 1:1 biometric liveness, and global sanction screening (OFAC, UN, EU, HMT) [37].
 * **Sandbox & Pricing:** **Free tier available**; volume pricing [37].
@@ -57,6 +62,7 @@ For identity verification covering the **Botswana National Identity Card (Omang)
 * **Official Documentation Links:** [VektorIndex Youverify Audit](https://www.vektorindex.com/compare/youverify-kyc-aml-nigeria-africa) [39].
 
 #### **6. VerifyAfrica (verify.africa)**
+
 * **Omang Verification Type:** Pan-African AI-driven identity verification engine covering all 54 African countries [44]. Coverage depth varies between direct registry checks and document-level verification depending on the market [45].
 * **Supported Checks:** Multi-document OCR extraction, MRZ & barcode parsing, AI tamper detection, liveness testing, registry verification where available, and AML/sanctions screening [46-49].
 * **Sandbox & Pricing:** Developer sandbox API available; custom demo and pricing upon request [44, 49].
@@ -121,6 +127,7 @@ For identity verification covering the **Botswana National Identity Card (Omang)
 ```
 
 #### Real-Time Gross Settlement (RTGS)
+
 * **System**: **Botswana Interbank Settlement System (BISS)** [8].
 * **Operator**: **Bank of Botswana** [1].
 * **Function**: Executes continuous, real-time, gross settlements for high-value and time-critical interbank and customer transactions in central bank money [8-10].
@@ -132,6 +139,7 @@ For identity verification covering the **Botswana National Identity Card (Omang)
   * **17:00 – 17:30**: End-of-day processing [11].
 
 #### Electronic Funds Transfer (EFT)
+
 * **Clearing House**: **Botswana Automated Clearing House (BACH)** [12, 13].
 * **Scale**: Cleared **12.72 million EFT transactions in 2025** [14, 15].
 * **Enhanced 4-Window Clearing & Settlement**: Effective **1 February 2026**, Bank of Botswana expanded daily clearing sessions across BISS and BACH from 3 to **4 daily weekday windows (09:00, 12:00, 15:00, and 17:00)** to eliminate transaction backlogs and improve market liquidity [16, 17].
