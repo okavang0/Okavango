@@ -4,6 +4,13 @@ This file records notable changes to Okavango. Dates are in West Africa Time (WA
 
 For current tasks and design decisions, see the [research roadmap](docs/research-roadmap.md) and [GitHub issues](https://github.com/okavang0/Okavango/issues). For the full technical history, see [merged pull requests](https://github.com/okavang0/Okavango/pulls?q=is%3Apr+is%3Amerged).
 
+## 2026-12-25
+
+### 2026-12-25 — Merged pull requests
+
+- docs\(providers\): add what the Smile ID onboarding form asks for [#113](https://github.com/okavang0/Okavango/pull/113) (coleRodneyMigisha).
+- docs\(ug\): add a warning-level NIN prefix check for citizens [#112](https://github.com/okavang0/Okavango/pull/112) (coleRodneyMigisha).
+
 ## 2026-12-24
 
 ### 2026-12-24 — Research and documentation
@@ -19,6 +26,12 @@ For current tasks and design decisions, see the [research roadmap](docs/research
 
 - Clarified that country expansion proposals may begin in either an issue or a Discussion, with formal approval still requiring community feedback. [#70](https://github.com/okavang0/Okavango/pull/70) (phensteve).
 - Expanded the general PR template with country and coverage categories. [#69](https://github.com/okavang0/Okavango/pull/69) (phensteve).
+
+### 2026-12-24 — Merged pull requests
+
+- docs\(providers\): confirm Smile ID coverage and sandbox access in four countries [#109](https://github.com/okavang0/Okavango/pull/109) (coleRodneyMigisha).
+- docs\(ug\): add KYC and payment provider research [#108](https://github.com/okavang0/Okavango/pull/108) (coleRodneyMigisha).
+- feat: automate changelog preparation under organization PR restrictions [#102](https://github.com/okavang0/Okavango/pull/102) (phensteve).
 
 ## 2026-12-23
 
