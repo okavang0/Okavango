@@ -4,6 +4,47 @@ This file records notable changes to Okavango. Dates are in West Africa Time (WA
 
 For current tasks and design decisions, see the [research roadmap](docs/research-roadmap.md) and [GitHub issues](https://github.com/okavang0/Okavango/issues). For the full technical history, see [merged pull requests](https://github.com/okavang0/Okavango/pulls?q=is%3Apr+is%3Amerged).
 
+## 2027-01-01
+
+### 2027-01-01 — Merged pull requests
+
+- docs\(ci\): summarise BCEAO KYC and CENTIF AML rules \(#133\) [#136](https://github.com/okavang0/Okavango/pull/136) (Cism-Ch).
+
+## 2026-12-30
+
+### 2026-12-30 — Merged pull requests
+
+- docs\(ci\): confirm ONECI ID formats and KYC acceptance research \(#131\) [#139](https://github.com/okavang0/Okavango/pull/139) (Cism-Ch).
+- docs\(ci\): complete payment rails research \(#134\) [#138](https://github.com/okavang0/Okavango/pull/138) (Cism-Ch).
+- docs\(ci\): settle ARTCI data protection open questions \(#132\) [#137](https://github.com/okavang0/Okavango/pull/137) (Cism-Ch).
+- docs\(ci\): propose Spec done for Côte d'Ivoire [#135](https://github.com/okavang0/Okavango/pull/135) (Cism-Ch).
+- docs\(za\): Netcash and Ozow test access \(#94\) [#130](https://github.com/okavang0/Okavango/pull/130) (trippydevsolo-lgtm).
+- docs\(ug\): add official evidence for six of the open gaps [#129](https://github.com/okavang0/Okavango/pull/129) (coleRodneyMigisha).
+- ci: automatically sync the country status checklist in #24 [#128](https://github.com/okavang0/Okavango/pull/128) (phensteve).
+- docs\(ci\): add Côte d'Ivoire country research [#127](https://github.com/okavang0/Okavango/pull/127) (Cism-Ch).
+
+## 2026-12-29
+
+### 2026-12-29 — Merged pull requests
+
+- docs\(ug\): propose Spec done for Uganda [#126](https://github.com/okavang0/Okavango/pull/126) (coleRodneyMigisha).
+- ci: add automated country specification readiness check [#118](https://github.com/okavang0/Okavango/pull/118) (phensteve).
+- docs\(governance\): establish country specification completion criteria [#116](https://github.com/okavang0/Okavango/pull/116) (phensteve).
+- docs\(za\): reconcile Paystack Starter limit, channels and transfers [#115](https://github.com/okavang0/Okavango/pull/115) (trippydevsolo-lgtm).
+
+## 2026-12-28
+
+### 2026-12-28 — Merged pull requests
+
+- docs\(ng\): reconcile Dojah and Youverify ID endpoint coverage [#114](https://github.com/okavang0/Okavango/pull/114) (abdulsamadtaiwo648-dotcom).
+
+## 2026-12-25
+
+### 2026-12-25 — Merged pull requests
+
+- docs\(providers\): add what the Smile ID onboarding form asks for [#113](https://github.com/okavang0/Okavango/pull/113) (coleRodneyMigisha).
+- docs\(ug\): add a warning-level NIN prefix check for citizens [#112](https://github.com/okavang0/Okavango/pull/112) (coleRodneyMigisha).
+
 ## 2026-12-24
 
 ### 2026-12-24 — Research and documentation
@@ -19,6 +60,12 @@ For current tasks and design decisions, see the [research roadmap](docs/research
 
 - Clarified that country expansion proposals may begin in either an issue or a Discussion, with formal approval still requiring community feedback. [#70](https://github.com/okavang0/Okavango/pull/70) (phensteve).
 - Expanded the general PR template with country and coverage categories. [#69](https://github.com/okavang0/Okavango/pull/69) (phensteve).
+
+### 2026-12-24 — Merged pull requests
+
+- docs\(providers\): confirm Smile ID coverage and sandbox access in four countries [#109](https://github.com/okavang0/Okavango/pull/109) (coleRodneyMigisha).
+- docs\(ug\): add KYC and payment provider research [#108](https://github.com/okavang0/Okavango/pull/108) (coleRodneyMigisha).
+- feat: automate changelog preparation under organization PR restrictions [#102](https://github.com/okavang0/Okavango/pull/102) (phensteve).
 
 ## 2026-12-23
 
